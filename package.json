@@ -5,8 +5,8 @@
   "description": "Copy Jira descriptions to a Pull Request description",
   "dependencies": {
     "@actions/core": "^1.10.0",
-    "@actions/github": "^9.1.0",
-    "@octokit/rest": "^22.0.1",
+    "@actions/github": "^6.0.0",
+    "@octokit/rest": "^20.1.2",
     "extended-markdown-adf-parser": "^2.4.0",
     "jira2md": "^3.0.1",
     "markdown-to-txt": "^2.0.1"
