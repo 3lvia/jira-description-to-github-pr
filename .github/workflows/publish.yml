@@ -10,7 +10,7 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
-      - uses: tgymnich/publish-github-action@v1
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: tgymnich/publish-github-action@fae5b5bf75434480dfbb2ddff6bf3b115b55fb45 # v1
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
