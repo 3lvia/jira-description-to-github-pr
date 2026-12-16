@@ -42,6 +42,7 @@ jobs:
 | `jira-token`      | Jira API token, see [Atlassian Docs](https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/) | `username:token`                  | Yes      |
 | `jira-ticket-id`  | Jira ticket ID                                                                                                                           | `TKP-123`                         | Yes      |
 | `jira-base-url`   | Organisation's sub-domain for Jira.                                                                                                      | https://testcompany.atlassian.net | Yes      |
+| `jira-web-url`    | Optional Jira web URL for clickable issue links (defaults to `jira-base-url`).                                                           | https://testcompany.atlassian.net | No       |
 | `jira-api-version`| api version to use                                                                                                                       | 3                                 | Yes      |
 
 ## Markdown Compatability
