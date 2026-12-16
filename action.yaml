@@ -14,6 +14,9 @@ inputs:
   jira-base-url: 
     description: "organization's jira url"
     required: true
+  jira-web-url:
+    description: "Optional Jira web URL for clickable issue links (defaults to jira-base-url)"
+    required: false
   jira-api-version: 
     description: "api version to use, e.g. '2' or '3'"
     required: true
